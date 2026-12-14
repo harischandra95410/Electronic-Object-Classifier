@@ -4,3 +4,5 @@ scikit-learn>=1.4
 pandas>=2.0
 numpy>=1.26
 opencv-python-headless>=4.9
+huggingface_hub
+Pillow
